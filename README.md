@@ -5,7 +5,6 @@ Este projeto contém testes automatizados para a aplicação web [Sauce Demo](ht
 ## Informações do Aluno e Professor
 
 * **Aluno:** Gabriel Morais Resplandes Sirqueira
-* **Matrícula:** UC23102715
 * **Professor:** Oscar Galdino
 
 ## Objetivo
